@@ -1,0 +1,141 @@
+:root {
+  --bg-primary: #1a1d21;
+  --bg-secondary: #23272b;
+  --bg-tertiary: #2c2f33;
+  --bg-hover: #35393e;
+  --bg-active: #0d6efd;
+  --text-primary: #e0e0e0;
+  --text-secondary: #b0b0b0;
+  --text-accent: #ffffff;
+  --border-color: #3a3f44;
+  --accent-blue: #0d6efd;
+  --accent-blue-hover: #0a58ca;
+  --shadow-color: rgba(0,0,0,0.3);
+  --header-height: 50px;
+  --sidebar-actions-height: 50px;
+  --new-group-divider-height: 30px;
+  --footer-height: 40px;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #0f1113; 
+  margin: 0; 
+  padding: 0; 
+  height: 100vh;
+  display: flex; 
+  overflow: hidden; 
+  color: var(--text-primary);
+}
+
+.app-container {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+}
+
+.browser-content {
+  padding: 24px; 
+  background-color: var(--bg-primary);
+  height: 100%; 
+  overflow-y: auto; 
+  border-radius: 12px 0 0 12px;
+}
+
+.browser-content h1 { 
+  color: var(--text-primary); 
+}
+
+.browser-content p { 
+  color: var(--text-secondary); 
+}
+
+.info-box {
+  background-color: var(--bg-secondary); 
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+}
+
+.info-box h2 { 
+  color: var(--accent-blue); 
+}
+
+.info-box ul li { 
+  color: var(--text-secondary); 
+}
+
+.rename-input {
+  width: 100%;
+  padding: 1px 3px;
+  background-color: var(--bg-primary);
+  border: 1px solid var(--accent-blue);
+  color: var(--text-primary);
+  border-radius: 3px;
+  outline: none;
+  box-sizing: border-box;
+  display: block !important;
+  position: absolute;
+  left: 0; 
+  top: 0; 
+  height: 100%;
+  z-index: 2;
+  margin: 0;
+}
+
+.tab-title-container .rename-input {
+  font-size: 0.825rem;
+}
+
+.group-name-container .rename-input {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 2px 4px;
+}
+
+#toggleSidedrawer-11 {
+  position: fixed; 
+  top: 16px; 
+  z-index: 1001;
+  background-color: var(--accent-blue); 
+  color: white;
+  padding: 10px 14px; 
+  border-radius: 20px; 
+  cursor: pointer;
+  font-size: 0.9rem; 
+  box-shadow: 0 2px 8px var(--shadow-color);
+  transition: right 0.35s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.2s, transform 0.2s;
+  display: flex;
+  align-items: center;
+  border: none;
+}
+
+#toggleSidedrawer-11:hover { 
+  background-color: var(--accent-blue-hover); 
+  transform: translateY(-1px); 
+}
+
+#toggleSidedrawer-11 i { 
+  margin-right: 6px; 
+}
+
+.space-icon:hover {
+  background-color: var(--accent-blue); 
+  color: var(--text-accent);
+  border-radius: 8px;
+}
+
+.space-icon.active {
+  background-color: var(--accent-blue); 
+  color: var(--text-accent);
+  box-shadow: 0 0 0 2px var(--bg-primary), 0 0 0 4px var(--accent-blue);
+}
+
+.space-icon.add-space-btn:hover {
+  border-style: solid; 
+  border-color: var(--accent-blue);
+  background-color: var(--bg-hover);
+}
+
+/* Import additional style requirements like Font Awesome */

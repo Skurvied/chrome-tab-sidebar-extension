@@ -1,0 +1,108 @@
+.tab-group-11 {
+    margin-bottom: 10px;
+    background-color: var(--bg-tertiary);
+    border-radius: 8px;
+    box-shadow: 0 1px 3px var(--shadow-color);
+    overflow: hidden;
+    transition: box-shadow 0.2s ease-out;
+  }
+  
+  .tab-group-11.dragging {
+    opacity: 0.7;
+    border: 1px solid var(--accent-blue);
+    transform: scale(1.02);
+    box-shadow: 0 5px 15px var(--shadow-color);
+  }
+  
+  .group-header-11 {
+    padding: 8px 12px; 
+    font-size: 0.75rem; 
+    font-weight: 600;
+    color: var(--text-primary); 
+    background-color: var(--bg-secondary);
+    cursor: pointer;
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;
+    transition: background-color 0.2s; 
+    border-bottom: 1px solid var(--border-color);
+    position: relative;
+  }
+  
+  .group-header-11:hover { 
+    background-color: var(--bg-hover); 
+  }
+  
+  .group-header-11.drag-over-group-header {
+    background-color: var(--bg-hover) !important;
+    box-shadow: inset 0 0 0 2px var(--accent-blue);
+  }
+  
+  .group-header-11 .group-name-container {
+    flex-grow: 1;
+    position: relative;
+    display: flex;
+    align-items: center;
+    margin-right: 8px;
+    min-height: 1.5em;
+  }
+  
+  .group-header-11 .group-name-display {
+    white-space: nowrap; 
+    overflow: hidden; 
+    text-overflow: ellipsis;
+    display: block;
+    width: 100%;
+  }
+  
+  .group-header-11 .group-actions {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+  }
+  
+  .group-header-11 .group-color-indicator-11 {
+    width: 8px; 
+    height: 8px; 
+    border-radius: 2px; 
+    margin-right: 8px; 
+    display: inline-block;
+    flex-shrink: 0;
+  }
+  
+  .group-header-11 .group-actions i { 
+    margin-left: 8px; 
+    color: var(--text-secondary); 
+    transition: color 0.2s; 
+  }
+  
+  .group-header-11 .group-actions i:hover { 
+    color: var(--text-primary); 
+  }
+  
+  .group-content-11 { 
+    padding: 8px; 
+    transition: background-color 0.2s ease-out; 
+  }
+  
+  .group-content-11.drag-over-group-content {
+    background-color: rgba(13, 110, 253, 0.05);
+    outline: 1px dashed var(--accent-blue);
+    outline-offset: -1px;
+  }
+  
+  .tab-group-11 .tab-group-11 {
+    margin: 8px 0;
+    box-shadow: none;
+    border: 1px solid var(--border-color); 
+    border-radius: 6px;
+  }
+  
+  .tab-group-11 .tab-group-11 .group-header-11 {
+    background-color: var(--bg-tertiary); 
+    padding-left: 10px;
+  }
+  
+  .tab-group-11 .tab-group-11 .group-content-11 { 
+    padding: 8px; 
+  }
